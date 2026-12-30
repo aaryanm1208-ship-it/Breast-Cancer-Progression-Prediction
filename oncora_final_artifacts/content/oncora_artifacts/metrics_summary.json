@@ -1,0 +1,19 @@
+{
+  "models": {
+    "CoxPH_L2": 0.55709,
+    "XGBoost_Cox": 0.60175,
+    "CatBoost_Cox": 0.58897,
+    "RSF": 0.59903,
+    "DeepSurv_PyTorch": 0.5821,
+    "XGBoost_Cox_NoShift": 0.59884,
+    "Ensemble_5Model_Rank": 0.61006
+  },
+  "clinical_stats": {
+    "log_rank_chi2": 52.2855,
+    "log_rank_p_value": 4.429360541785833e-12,
+    "adversarial_auc": 0.99942
+  },
+  "n_train": 1146,
+  "n_test": 6,
+  "n_features": 431
+}

@@ -1,0 +1,44 @@
+{
+  "train_shape": [
+    1146,
+    295
+  ],
+  "test_shape": [
+    6,
+    293
+  ],
+  "sample_sub_columns": [
+    "USUBJID",
+    "prediction"
+  ],
+  "id_col": "USUBJID",
+  "time_col": "PROGRESSDAY",
+  "event_col": "PROGRESS",
+  "event_rate": 0.5288,
+  "common_numeric_count": 291,
+  "common_categorical_count": 0,
+  "all_zero_in_train_count": 60,
+  "high_missing_gt50_count": 99,
+  "missing_pct_top20": {
+    "SAESOC_12": 0.863,
+    "SAESOC_10": 0.863,
+    "SAESOC_11": 0.863,
+    "SAEHLG_14": 0.863,
+    "SAEHLG_12": 0.863,
+    "SAEHLG_40": 0.863,
+    "SAESOC_5": 0.863,
+    "SAESOC_6": 0.863,
+    "SAESOC_7": 0.863,
+    "SAESOC_8": 0.863,
+    "SAESOC_9": 0.863,
+    "SAESOC_3": 0.863,
+    "SAESOC_4": 0.863,
+    "SAESOC_2": 0.863,
+    "SAEHLG_7": 0.863,
+    "SAEHLG_9": 0.863,
+    "SAEHLG_10": 0.863,
+    "SAEHLG_11": 0.863,
+    "SAESOC_1": 0.863,
+    "SAEHLG_1": 0.863
+  }
+}

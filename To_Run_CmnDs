@@ -1,0 +1,8 @@
+cd "D:\Personal Projects\Breast Cancer Progression Prediction\ONCORA\backend"
+python -m uvicorn main:app --reload --port 8000
+
+
+
+
+cd "D:\Personal Projects\Breast Cancer Progression Prediction\ONCORA\frontend"
+npm run dev
